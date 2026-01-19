@@ -30,19 +30,19 @@
 *(Vui lòng chèn 5 hình ảnh demo của hệ thống vào bên dưới)*
 
 ### 1. Dashboard tổng quan
-![Dashboard](link-to-image-1)
+<img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/a7fcb8af-45fe-4d46-a603-117f01e903f0" />
 
 ### 2. Quản lý khách hàng
-![Customer Management](link-to-image-2)
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/9f30ad2c-cdcb-4456-81e3-244d8c43dd28" />
 
-### 3. Quy trình bán hàng
-![Sales Process](link-to-image-3)
+### 3. Quy trình danh mục
+<img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/76839aa6-87e3-450f-bb02-8a57b00780e7" />
 
 ### 4. Quản lý sản phẩm
-![Product Management](link-to-image-4)
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/2982808a-b1ef-4542-9284-0f76be121c14" />
 
 ### 5. Quản lý đơn hàng
-![Order Management](link-to-image-5)
+<img width="1918" height="901" alt="image" src="https://github.com/user-attachments/assets/509cb916-0489-4eaa-91cd-514a2c225dea" />
 
 ## Hướng dẫn cài đặt
 
